@@ -6,6 +6,18 @@
   "releases": [
     {
       "enabled": true,
+      "version": "3.23.0",
+      "build_number": 136,
+      "published_at": "2026-12-30",
+      "notes": [
+        "开局、换题和再次落在同一格时，优先避开最近出现过的任务。",
+        "切到后台时倒计时自动暂停。续局时保留剩余时间，轻点即可继续。",
+        "默认启用最近任务预览保护，可在「显示与声音」中禁止截图和录屏。旧版系统的预览效果可能因设备而异。"
+      ],
+      "source": "private-release"
+    },
+    {
+      "enabled": true,
       "version": "3.22.3",
       "build_number": 135,
       "published_at": "2026-12-29",

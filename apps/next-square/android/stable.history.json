@@ -6,6 +6,18 @@
   "releases": [
     {
       "enabled": true,
+      "version": "3.24.1",
+      "build_number": 138,
+      "published_at": "2026-12-30",
+      "notes": [
+        "修复续局后第一次掷骰总是出现相同点数的问题。",
+        "掷骰或走棋时退出，续局后会按已掷出的点数走完剩余步数。",
+        "修复旧对局仍会显示已删除、修改或停用的任务内容的问题。"
+      ],
+      "source": "private-release"
+    },
+    {
+      "enabled": true,
       "version": "3.24.0",
       "build_number": 137,
       "published_at": "2026-12-30",

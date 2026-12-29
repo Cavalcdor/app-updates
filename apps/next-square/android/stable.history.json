@@ -6,6 +6,18 @@
   "releases": [
     {
       "enabled": true,
+      "version": "3.24.0",
+      "build_number": 137,
+      "published_at": "2026-12-30",
+      "notes": [
+        "暂停时隐藏对局画面，也可以屏蔽当前内置任务，免费换一道。",
+        "结算页分别统计完成、跳过和换题次数。对局记录支持按玩法筛选、查看详情和单局删除。",
+        "自定义任务可以搜索、按玩法筛选或暂时停用。新增对局常亮开关，纯黑主题关闭背景柔光。"
+      ],
+      "source": "private-release"
+    },
+    {
+      "enabled": true,
       "version": "3.23.0",
       "build_number": 136,
       "published_at": "2026-12-30",

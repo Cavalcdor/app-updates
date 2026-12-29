@@ -6,6 +6,19 @@
   "releases": [
     {
       "enabled": true,
+      "version": "3.24.2",
+      "build_number": 139,
+      "published_at": "2026-12-30",
+      "notes": [
+        "金色格每局只触发一次，续局也会保留领取状态",
+        "首页显示系列赛局数和比分，结束后可查看结果",
+        "暂时关闭更新提醒后，次日仍可收到同一版本的提醒",
+        "跳过和换题共用次数，免费次数单独显示"
+      ],
+      "source": "private-release"
+    },
+    {
+      "enabled": true,
       "version": "3.24.1",
       "build_number": 138,
       "published_at": "2026-12-30",
